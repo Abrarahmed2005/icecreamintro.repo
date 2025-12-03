@@ -1,0 +1,137 @@
+
+.navbar{
+    display: flex;
+    padding-top: 20px;
+}
+.nav{
+    display: inline-flex;
+    gap: 20px;
+    list-style: none;
+    margin-left: 150px;
+}
+li{
+    color: white;
+    font-size: large;
+}
+li>span{
+    color:rgb(190, 75, 94) ;
+}
+.btn-1{
+    margin-left: 240px;
+    background-color: white;
+    color: rgb(190, 75, 94);
+    border-radius: 40px;
+    height: 50px;
+    width: 150px;
+    padding-right: 10px;
+    font-size: large;
+    border-style: none;
+}
+.parent-intro{
+    background-color:#FFB6C1;
+    /* height: auto; */
+}
+.content-intro{
+    display: flex;
+}
+/* .main-image{
+    background-color:rgb(187, 121, 132) ;
+    border-radius: 100px;
+    width: 200px;
+    margin-left: 540px;
+} */
+ /* .main-image{
+    background-color: rgb(151, 101, 110);
+          
+     position: absolute;
+        left: 620px;
+        top: 200px;
+        width: 250px;
+        border-radius: 100%;
+        height: 200px;
+        z-index: -1;
+ } */
+.right-content{
+    margin-left: 60px;
+    padding-top: 120px;
+    font-size: larger;
+    font-family: "Roboto", sans-serif;
+}
+.center-image{
+    background-color:#F9A9B8 ;
+    width: 570px;
+    border-radius: 370px;
+    margin-left: 90px;
+}
+.main-image{
+    margin-left: 160px;
+    padding-top: 20px;
+}
+
+.left-content{
+    margin-left: 130px;
+    padding-top: 45px;
+    font-size: 50px;
+    color: white;
+    font-family: "Roboto", sans-serif;
+    text-transform: uppercase;
+}
+span{
+    color: rgb(190, 75, 94);
+    margin-top: -20px;
+}
+.para3{
+    font-size: 40px;
+    color: rgb(190, 75, 94);
+}
+.para4{
+    font-size: 40px;
+    color: rgb(190, 75, 94);
+}
+.small-span{
+    font-size: 25px;
+    color: white;
+}
+.small-parent{
+    display: flex;
+    gap: 5px;
+    margin-top: 20px;
+    /* margin-left: 115px; */
+}
+.bg-pink{
+    background-color:  rgb(190, 75, 94);
+    font-size: 30px;
+    border-radius: 30px;
+    border-style: none;
+    height: 50px;
+    width: 140px;
+    margin-top: -40px;
+    text-align: center;
+    padding-top: 15px;
+    text-transform: capitalize;
+}
+.bg-pink>button{
+    font-size: 10px;
+}
+.bg-white{
+    background-color: white;
+    color: rgb(190, 75, 94);
+    font-size: 30px;
+    border-radius: 30px;
+    border-style: none;
+    height: 50px;
+    width: 210px;
+    margin-top: -40px;
+    text-align: center;
+    padding-top: 15px;
+     text-transform: capitalize;
+}
+.mini-parent{
+    display: inline-flex;
+    width: 260px;
+   
+}
+.para5{
+    font-size: 20px;
+    padding-top: 55px;
+}
